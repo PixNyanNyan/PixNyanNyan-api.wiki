@@ -30,7 +30,7 @@ id|array of integers|no|
 passwd|string|conditional*|
 del_pic|boolean|yes|delete picture only
 
-*Admins can delete without passwd.
+*Only admins can delete without passwd.
 
 ### Response
 
