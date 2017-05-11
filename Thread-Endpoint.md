@@ -10,7 +10,7 @@ client_id|string|yes|used to check if user owned the post
 
 ### Response
 
-Array of 10 threads, each with 5 last replies.
+Array of 10 threads, each with 5 latest replies.
 
 ## GET /api/threads/{id}
 
