@@ -6,6 +6,10 @@ The following shows detail API usage and descriptions, however, they're subject 
 
 * Broadcasting changes made to posts
 
+### [Config](https://github.com/PixNyanNyan/PixNyanNyan-api/wiki/Config-Endpoint)
+
+* Retrieve backend configurations.
+
 ### [Thread](https://github.com/PixNyanNyan/PixNyanNyan-api/wiki/Thread-Endpoint)
 
 * Display posts in nested structure
