@@ -6,7 +6,7 @@ The following shows detail API usage and descriptions, however, they're subject 
 
 * Broadcasting changes made to posts
 
-### Thread
+### [Thread](https://github.com/PixNyanNyan/PixNyanNyan-api/wiki/Thread-Endpoint)
 
 * Display posts in nested structure
 
@@ -16,7 +16,7 @@ The following shows detail API usage and descriptions, however, they're subject 
 * Delete posts
 * Search posts
 
-### Admin login
+### [Admin login](https://github.com/PixNyanNyan/PixNyanNyan-api/wiki/Admin-Login-Endpoint)
 
 * Login using credentials
 * Renew JWT auth token
