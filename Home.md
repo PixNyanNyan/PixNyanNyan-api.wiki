@@ -1,5 +1,19 @@
 Welcome to the PixNyanNyan-api wiki!
 
+## Environment variables
+
+```
+RECAPTCHA_SITE_KEY={PUBLIC SITE KEY}
+RECAPTCHA_SECRET_KEY={SECRET RECAPTCHA KEY}
+SECRET_KEY_BASE={SECRET RAILS KEY}
+JWT_SECRET={JWT KEY}
+MAX_IMAGE_KB_SIZE=5120
+MAX_POST_MESSAGE_WORDCOUNT=300
+ALLOWED_ORIGIN=http://localhost:4200|http://example.com
+```
+
+## API
+
 The following shows detail API usage and descriptions, however, they're subject to change in the future.
 
 ### Cable(Websocket)
