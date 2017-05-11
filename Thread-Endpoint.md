@@ -10,7 +10,7 @@ client_id|string|yes|used to check if user owned the post
 
 ### Response
 
-Array of 10 threads, each with 5 latest replies.
+Array of 10 [threads](https://github.com/PixNyanNyan/PixNyanNyan-api/wiki/Post-Serializer), each with 5 latest replies.
 
 ## GET /api/threads/{id}
 
@@ -24,4 +24,4 @@ client_id|string|yes|used to check if user owned the post
 
 ### Response
 
-Main post with 10 replies.
+Main [post](https://github.com/PixNyanNyan/PixNyanNyan-api/wiki/Post-Serializer) with 10 replies.
