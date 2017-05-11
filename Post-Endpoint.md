@@ -1,39 +1,60 @@
-### POST /api/posts (create)
+## POST /api/posts (create)
 
-param|type|optional
------|----|--------
-title|string|yes
-author|string|yes
-email|string|yes
-message|string|conditional*
-image|file|conditional*
-parent_post_id|integer|yes
-delete_password|string|yes
-client_id|string|yes
-g-recaptcha-response|string|no
+### Request
+
+param|type|optional|remarks
+-----|----|--------|-------
+title|string|yes|
+author|string|yes|
+email|string|yes|
+message|string|conditional*|
+image|file|conditional*|
+parent_post_id|integer|yes|
+delete_password|string|yes|
+client_id|string|yes|used to check if user owned the post
+g-recaptcha-response|string|no|google recaptcha response
 
 *At least one of `message` or `image` should exists.
 
-### DELETE /api/posts
+### Response
 
-param|type|optional
------|----|--------
-id|array of integers|no
-passwd|string|conditional*
-del_pic|boolean|yes
+Serialized post object or error message.
 
-*Admin can delete without passwd.
+## DELETE /api/posts
 
-### GET /api/posts/search
+### Request
 
-param|type|optional
------|----|--------
-by_identity_hash|string|yes*
-by_tripcode|string|yes*
-by_client_id|string|yes*
-by_content|string|yes*
-lower_limit|integer|yes
-upper_limit|integer|yes
-client_id|string|yes
+param|type|optional|remarks
+-----|----|--------|-------
+id|array of integers|no|
+passwd|string|conditional*|
+del_pic|boolean|yes|delete picture only
+
+*Admins can delete without passwd.
+
+### Response
+
+Serialized post objects that have been destroyed.
+
+## GET /api/posts/search
+
+### Request
+
+param|type|optional|remarks
+-----|----|--------|-------
+by_identity_hash|string|yes*|
+by_tripcode|string|yes*|
+by_client_id|string|yes*|
+by_title|string|yes*|
+by_author|string|yes*|
+by_email|string|yes*|
+by_message|string|yes*|
+lower_limit|integer|yes|returned post id should be greater than this value
+upper_limit|integer|yes|returned post id should be smaller than this value
+client_id|string|yes|used to check if user owned the post
 
 *Without `by_` params, nothing will be returned.
+
+### Response
+
+Array of posts without nested structure.
