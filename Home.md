@@ -10,7 +10,7 @@ The following shows detail API usage and descriptions, however, they're subject 
 
 * Display posts in nested structure
 
-### Post
+### [Post](https://github.com/PixNyanNyan/PixNyanNyan-api/wiki/Post-Endpoint)
 
 * Submit post
 * Delete posts
