@@ -18,7 +18,7 @@ g-recaptcha-response|string|no|google recaptcha response
 
 ### Response
 
-Serialized post object or error message.
+Serialized [post object](https://github.com/PixNyanNyan/PixNyanNyan-api/wiki/Post-Serializer) or error message.
 
 ## DELETE /api/posts
 
@@ -34,7 +34,7 @@ del_pic|boolean|yes|delete picture only
 
 ### Response
 
-Serialized post objects that have been destroyed.
+Serialized [post objects](https://github.com/PixNyanNyan/PixNyanNyan-api/wiki/Post-Serializer) that have been destroyed.
 
 ## GET /api/posts/search
 
@@ -57,4 +57,4 @@ client_id|string|yes|used to check if user owned the post
 
 ### Response
 
-Array of posts without nested structure.
+Array of [posts](https://github.com/PixNyanNyan/PixNyanNyan-api/wiki/Post-Serializer) without nested structure.
