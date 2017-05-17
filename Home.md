@@ -10,6 +10,8 @@ JWT_SECRET={JWT KEY}
 MAX_IMAGE_KB_SIZE=5120
 MAX_POST_MESSAGE_WORDCOUNT=300
 ALLOWED_ORIGIN=http://localhost:4200|http://example.com|http://example2.com
+
+#BYPASS_RECAPTCHA=1
 ```
 
 ## API
